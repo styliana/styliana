@@ -10,7 +10,7 @@
 ### 👩‍💻 About Me
 
 * 🎓 Studying **Computer Science**, combining engineering development with soft skills.
-* 🧩 As a **Scrum Master**, I support teams in Agile environments, facilitate DFMEA processes, and help remove impediments.
+* 🧩 As a **Scrum Master**, I support teams in Agile environments, facilitate DFMEA processes, and help remove impediments. Scrum Master with technical background! Yay!
 * 📅 Experienced **Project & Event Coordinator** – planning, managing resources, and attention to detail are my natural habitat.
 * 🎯 Certified **PSM I** (Professional Scrum Master I).
 * 📫 How to reach me: <a href="https://linkedin.com/in/aleksandra-golek/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="20"></a>
