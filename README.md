@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Aleksandra! 👋 🤡</h1>
-<h3 align="center">CS Student | Scrum Master | Project & Event Coordinator</h3>
+<h3 align="center">CS Student | Project & Event Coordinator</h3>
 
 <p align="center">
   Bridging the gap between technology and effective management. I am constantly looking for ways to optimize team workflows, solve problems efficiently, minimize risks and deliver projects well! 🚀
@@ -10,9 +10,8 @@
 ### 👩‍💻 About Me
 
 * 🎓 Studying **Computer Science**, combining engineering development with soft skills.
-* 🧩 As a **Scrum Master**, I support teams in Agile environments, facilitate DFMEA processes, and help remove impediments. Scrum Master with technical background! Yay!
+* 🧩 As a **Scrum Master (certified PSM I)**, I support teams in Agile environments, facilitate DFMEA processes, and help remove impediments. Scrum Master with technical background! Yay!
 * 📅 Experienced **Project & Event Coordinator** – planning, managing resources, and attention to detail are my natural habitat.
-* 🎯 Certified **PSM I** (Professional Scrum Master I).
 * 📫 How to reach me: <a href="https://linkedin.com/in/aleksandra-golek/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="20"></a>
 
 ### 🛠️ Tech Stack & Tools
